@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "skills": [
+    { "id": "wx-education", "name": "教育类", "path": "skills/wx-education/SKILL.md" },
+    { "id": "wx-festival", "name": "节日类", "path": "skills/wx-festival/SKILL.md" },
+    { "id": "wx-tech", "name": "科技类", "path": "skills/wx-tech/SKILL.md" },
+    { "id": "wx-gov", "name": "党政类", "path": "skills/wx-gov/SKILL.md" }
+  ]
+}

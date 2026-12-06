@@ -1,9 +1,135 @@
 {
   "version": "1.0.0",
+  "shared": [
+    {
+      "id": "common-rules",
+      "name": "通用底层规范",
+      "description": "微信公众号 HTML 兼容红线、安全标签白名单、内联样式约束、SVG/素材规范、通用组件结构与 JSON 输出协议。",
+      "path": "shared/common-rules.md"
+    }
+  ],
   "skills": [
-    { "id": "wx-education", "name": "教育类", "path": "skills/wx-education/SKILL.md" },
-    { "id": "wx-festival", "name": "节日类", "path": "skills/wx-festival/SKILL.md" },
-    { "id": "wx-tech", "name": "科技类", "path": "skills/wx-tech/SKILL.md" },
-    { "id": "wx-gov", "name": "党政类", "path": "skills/wx-gov/SKILL.md" }
+    {
+      "id": "wx-education",
+      "name": "教育类",
+      "description": "面向学校、教育机构、研学营地、读书会、少儿美育与家校通知的公众号视觉排版 Skill，兼顾亲和力、清晰层级与知识可读性。",
+      "path": "skills/wx-education/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "教育",
+        "校园",
+        "研学",
+        "招生",
+        "家校沟通",
+        "读书会",
+        "少儿美育"
+      ]
+    },
+    {
+      "id": "wx-festival",
+      "name": "节日类",
+      "description": "面向中国传统节日、二十四节气、国际节日与月度问候的公众号视觉排版 Skill，突出节令氛围、仪式感与活动转化。",
+      "path": "skills/wx-festival/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "节日",
+        "二十四节气",
+        "传统佳节",
+        "节庆活动",
+        "月度序章",
+        "品牌借势"
+      ]
+    },
+    {
+      "id": "wx-tech",
+      "name": "科技类",
+      "description": "面向人工智能、软件工具评测、B2B 产品发布、技术深度解析与科技公司招聘的公众号视觉排版 Skill，强调信息密度、理性秩序与现代感。",
+      "path": "skills/wx-tech/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "科技",
+        "AI",
+        "效率工具",
+        "产品发布",
+        "企业宣传",
+        "科技招聘",
+        "深度评测"
+      ]
+    },
+    {
+      "id": "wx-gov",
+      "name": "党政类",
+      "description": "面向党建学习、两会及政策解读、政务发布、法治安全公益与荣誉喜报的公众号视觉排版 Skill，注重庄重规范、权威可读与严谨层级。",
+      "path": "skills/wx-gov/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "党政",
+        "党建",
+        "政务宣传",
+        "政策解读",
+        "法治公益",
+        "荣誉喜报",
+        "通知公告"
+      ]
+    },
+    {
+      "id": "wx-lifestyle",
+      "name": "生活文旅类",
+      "description": "面向旅游路线攻略、城市慢生活探店、文艺随笔书评、家居美学与国风文博专栏的公众号视觉排版 Skill，强调留白叙事与画报感。",
+      "path": "skills/wx-lifestyle/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "生活美学",
+        "文旅攻略",
+        "随笔散文",
+        "探店咖啡",
+        "国风文博",
+        "家居慢生活"
+      ]
+    },
+    {
+      "id": "wx-health",
+      "name": "健康养生类",
+      "description": "面向现代医疗科普、口腔/皮肤防护、中医本草养生、四时调养及运动健身赛事的公众号视觉排版 Skill，平衡专业信赖感与温和亲切度。",
+      "path": "skills/wx-health/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "医疗健康",
+        "科学科普",
+        "中医养生",
+        "护肤口腔",
+        "运动健身",
+        "医护致敬"
+      ]
+    },
+    {
+      "id": "wx-business",
+      "name": "商业营销类",
+      "description": "面向电商大促、品牌上新、企业年终总结、团队招聘与本地生活/家政服务推广的公众号视觉排版 Skill，突出卖点聚焦与行动转化。",
+      "path": "skills/wx-business/SKILL.md",
+      "shared": [
+        "shared/common-rules.md"
+      ],
+      "tags": [
+        "商业营销",
+        "电商大促",
+        "品牌宣发",
+        "招聘资讯",
+        "年度总结",
+        "社区便民"
+      ]
+    }
   ]
 }

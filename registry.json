@@ -6,6 +6,12 @@
       "name": "通用底层规范",
       "description": "微信公众号 HTML 兼容红线、安全标签白名单、内联样式约束、SVG/素材规范、通用组件结构与 JSON 输出协议。",
       "path": "shared/common-rules.md"
+    },
+    {
+      "id": "anti-ai-craft-guide",
+      "name": "去 AI 化精排工艺与新样式制作指南",
+      "description": "严禁生成 AI 画风、套壳换色与廉价几何假插画/假二维码的硬性红线，以及基于人工精排拆解与杂志级版面经营的制作规范。",
+      "path": "shared/anti-ai-craft-guide.md"
     }
   ],
   "skills": [
@@ -16,7 +22,8 @@
       "description": "面向学校、教育机构、研学营地、读书会、少儿美育与家校通知的公众号视觉排版 Skill，兼顾亲和力、清晰层级与知识可读性。",
       "path": "skills/wx-education/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "教育",
@@ -35,7 +42,8 @@
       "description": "面向中国传统节日、二十四节气、国际节日与月度问候的公众号视觉排版 Skill，突出节令氛围、仪式感与活动转化。",
       "path": "skills/wx-festival/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "节日",
@@ -53,7 +61,8 @@
       "description": "面向人工智能、软件工具评测、B2B 产品发布、技术深度解析与科技公司招聘的公众号视觉排版 Skill，强调信息密度、理性秩序与现代感。",
       "path": "skills/wx-tech/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "科技",
@@ -72,7 +81,8 @@
       "description": "面向党建学习、两会及政策解读、政务发布、法治安全公益与荣誉喜报的公众号视觉排版 Skill，注重庄重规范、权威可读与严谨层级。",
       "path": "skills/wx-gov/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "党政",
@@ -91,7 +101,8 @@
       "description": "面向旅游路线攻略、城市慢生活探店、文艺随笔书评、家居美学与国风文博专栏的公众号视觉排版 Skill，强调留白叙事与画报感。",
       "path": "skills/wx-lifestyle/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "生活美学",
@@ -109,7 +120,8 @@
       "description": "面向现代医疗科普、口腔/皮肤防护、中医本草养生、四时调养及运动健身赛事的公众号视觉排版 Skill，平衡专业信赖感与温和亲切度。",
       "path": "skills/wx-health/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "医疗健康",
@@ -127,7 +139,8 @@
       "description": "面向电商大促、品牌上新、企业年终总结、团队招聘与本地生活/家政服务推广的公众号视觉排版 Skill，突出卖点聚焦与行动转化。",
       "path": "skills/wx-business/SKILL.md",
       "shared": [
-        "shared/common-rules.md"
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
       ],
       "tags": [
         "商业营销",

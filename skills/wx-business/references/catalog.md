@@ -5,13 +5,3 @@
 - 橙黑招聘资讯：references/editorial-recruitment.html。参考暖米色背景、黑色大标题、橙色数字与点形图标、横向胶囊标签、细线列表、白色圆角岗位卡、双栏信息、橙色行动卡及留白；适用于招聘、团队介绍、服务清单与资讯。文字、数字及标题为可编辑 HTML，示例联系方式须替换。
 
 - 红金荣誉喜报：references/celebration-awards.html。参考喜庆红底、金色大标题、金色胶囊副标、浅金双线引言、PART 色带、白底图文卡与红色圆形编号。照片为待替换占位，文字可编辑。
-
-- 暖棕便民社区志：references/warm-community-circle.html。暖米棕底（#FBF7F4/#F5ECE0）配咖棕（#714F4D），含街区建筑与生活圈示意图，适合社区便民、家政服务与民生资讯。
-
-- 赤金企划总结志：references/annual-summary-redgold.html。正红鎏金头（#C80E10/#FFE8B8）配暖米白卡，含三大亮点柱、趋势增长图插画与年度规划清单，适合公司年终/季度工作总结。
-
-- 黑金品质生活志：references/quality-living-espresso.html。暖象牙底（#FFFBF5→#F5EDE1）配焦糖金（#C27B2B/#E1B481）与深黑标题（#020101），含家居手冲咖啡与室内美学原创插画，适合家居美学、生活方式与个人 Vlog 专栏。
-
-- 潮绿年终盛典志：references/year-end-neon-festival.html。酷黑背景（#181A18）配纯白粗黑框硬阴影卡片、荧光潮绿（#04EB66）与亮红（#FB5041），含霓虹大促舞台原创插画，适合双十二、年终大促与潮流活动宣发。
-
-- 明黄双十一大促志：references/double-eleven-amber-sale.html。明黄波普底（#FFE961）配烈焰橙（#FF5700）与粗黑描边卡片，含大促主会场原创插画与三档满减清单，适合双十一、电商大促、品牌上新与优惠活动推文。

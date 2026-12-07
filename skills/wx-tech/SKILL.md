@@ -4,6 +4,7 @@ name: 科技类公众号视觉排版
 version: 1.0.0
 shared:
   - shared/common-rules.md
+  - shared/anti-ai-craft-guide.md
 tags:
   - 科技
   - AI
@@ -18,6 +19,8 @@ description: 面向人工智能、软件工具评测、B2B 产品发布、技术
 # 科技类公众号视觉排版 Skill
 
 > **共用规范声明**：本 Skill 严格遵循 [`shared/common-rules.md`](../../shared/common-rules.md) 中的微信 HTML 兼容红线、内联样式约束、SVG/素材安全规范及 JSON 输出协议。
+
+> **去 AI 化硬性红线**：本 Skill 严格遵循 [`shared/anti-ai-craft-guide.md`](../../shared/anti-ai-craft-guide.md)。**严禁生成 AI 画风与套壳换色模板**（禁止千篇一律的“顶部胶囊 + 居中大标题 + 几何假 SVG → 圆角白底导语卡 → PART 01/02 白卡 → 底部假二维码”固定骨架），**严禁用基础几何 SVG 拼贴廉价假插画或假二维码**。排版须先查阅本目录 `references/catalog.md` 中的人工精排手法，结合文章内容独立经营版面、字号级差与留白节奏。
 
 ---
 

@@ -62,3 +62,10 @@ description: 面向旅游路线攻略、城市慢生活探店、文艺随笔书�
 
 - **画面感与情绪价值**：随笔类重在细腻观察与留白，少说教；攻略类重在“可直接照抄”的实用路线、避坑细节与时间分配。
 - **呼吸感排版**：善用短段落、单句成行与适当段距，让读者在手机端有翻阅纸质生活杂志的舒适体验。
+
+---
+
+## 5. 精选原创示范模板（已入库）
+
+- **`references/song-porcelain-tea.html`（宋韵器物志 · 画报随笔风）**：参照《单读》/《知日》编排，全出血茶盏封面（`assets/song-tea-hero.png`）+ 宣纸负边距叠层题签、无框大留白正文、篆香轻烟动图（`assets/incense-smoke-drift.gif`）、俯拍插页（`assets/song-tea-plate.png`）、右缩进书籍旁注与真实二维码尾栏（`assets/demo-qrcode.png`）。
+- **`references/persimmon-snow-letter.html`（霜天柿红 · 冬日来信水彩绘本风）**：冰蓝霜雪与暖红柿子冷暖对比，全出血水彩封面（`assets/persimmon-snow-hero.png`）+ 雪白叠层信笺题头与竖排短诗、无方框透明底柿枝飘雪动图（`assets/persimmon-snow-drift.gif`）、暖灯热饺故事插页（`assets/persimmon-snow-plate.png`）、霜蓝手账夹页与真实二维码尾笺（`assets/demo-qrcode.png`）。

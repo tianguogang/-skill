@@ -5,3 +5,5 @@
 - 橙黑招聘资讯：references/editorial-recruitment.html。参考暖米色背景、黑色大标题、橙色数字与点形图标、横向胶囊标签、细线列表、白色圆角岗位卡、双栏信息、橙色行动卡及留白；适用于招聘、团队介绍、服务清单与资讯。文字、数字及标题为可编辑 HTML，示例联系方式须替换。
 
 - 红金荣誉喜报：references/celebration-awards.html。尊贵红底（#B5120A）配鎏金大字（#FFF0BE）与原创鎏金星芒荣誉桂冠动图（assets/golden-sparkle-crest.gif），包含双金线庆贺导语、三列核心成绩亮点条、PART 01 颁奖实景图位与成果要点卡。照片为待替换占位，文字与数据全可编辑。
+
+- 先锋杂志深度专刊：references/editorial-magazine-feature.html。画廊纯白底（#FFFFFF）配深墨黑（#111317）、克莱因钴蓝（#0F4C81）与赤陶橙（#D9532F）克制点缀，采用粗黑杂志栏线报头、三列关键指标速览条、超大细体印刷序号、原创动态波形分隔动图（assets/kinetic-wave-divider.gif）、深色 table 无缝核心洞察盒与印刷级三列对照表。适合商业深度特稿、行业报告、品牌战略发布与产品拆解。

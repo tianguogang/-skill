@@ -172,6 +172,21 @@
         "分割线",
         "重点标注"
       ]
+    },
+    {
+      "id": "aiibii-publish-push",
+      "name": "外部 AI 一键推送到 AI 稿派",
+      "styleScope": "UTILITY",
+      "description": "面向 Claude Code / Cursor / Codex / Gemini 等外部 AI 工具的开源推送 Skill，自动上传本地配图并将生成的公众号 HTML 推文一键导入 AI 稿派草稿箱，直通 Web 与微信小程序预览发布。",
+      "path": "skills/aiibii-publish-push/SKILL.md",
+      "shared": [],
+      "tags": [
+        "外部推送",
+        "开放API",
+        "自动化发布",
+        "小程序同步",
+        "跨工具集成"
+      ]
     }
   ]
 }

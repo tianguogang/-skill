@@ -174,6 +174,25 @@
       ]
     },
     {
+      "id": "wx-jiuye-youguang",
+      "name": "旧页有光·纸本杂志",
+      "styleScope": "FULL_ARTICLE",
+      "description": "面向「旧页有光」等人文阅读、书摘随笔与独立书店画报风格公众号的精排 Skill，采用浅米白纸本杂志质感、琥珀褐点缀、内联 SVG 信息图与标准化底部二维码名片。",
+      "path": "skills/wx-jiuye-youguang/SKILL.md",
+      "shared": [
+        "shared/common-rules.md",
+        "shared/anti-ai-craft-guide.md"
+      ],
+      "tags": [
+        "阅读随笔",
+        "旧书",
+        "纸本杂志",
+        "独立书店",
+        "人文专栏",
+        "轻画报"
+      ]
+    },
+    {
       "id": "aiibii-publish-push",
       "name": "外部 AI 一键推送到 AI 稿派",
       "styleScope": "UTILITY",
